@@ -1,0 +1,11 @@
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+sqlalchemy==2.0.23
+pymysql==1.1.0
+passlib[bcrypt]==1.7.4
+PyJWT>=2.4.0
+pydantic==2.5.0
+pydantic-core==2.14.1
+typing-extensions==4.8.0
+cloudinary==1.40.0
+razorpay==1.4.2

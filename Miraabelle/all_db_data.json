@@ -1,0 +1,2693 @@
+{
+  "about_pages": [
+    {
+      "id": "933e2a9b-c028-4988-aecd-251717bdd54b",
+      "slug": "about-us",
+      "brand": "Miraa Belle",
+      "content_json": "{\"content\":\"Shine with Elegance.\\n\\nAt Miraa Belle, we believe jewelry should be more than an accessory \u2013 it should be a daily reminder of your quiet power and timeless elegance.\\n\\nOur journey began when a mother, balancing dreams and motherhood, envisioned jewelry that reflects a woman's grace while standing up to the pace of her day. Each piece is thoughtfully designed and crafted with anti-tarnish gold plating, ensuring your favorites remain your favorites for years, not months.\\n\\nWe source high-quality materials and work with skilled artisans to bring you collections that whisper luxury yet feel personal, wearable, and versatile. From layered necklaces that complement your coffee runs to statement pieces that sparkle under soft dinner lights, Miraa Belle is here to celebrate you.\\n\\nAnd as a mother building a brand with her daughter by her side, every piece carries a promise:\\n\\n\u2728 To add a little sparkle from our world to yours.\\n\u2728 To remind you that elegance isn't loud; it's lasting.\\n\\nThank you for choosing to shine with us.\"}",
+      "is_published": 1,
+      "created_at": "2025-10-21 10:17:49",
+      "updated_at": "2025-10-21 10:17:49"
+    },
+    {
+      "id": "a97a73aa-d2f7-409e-96b9-0b170870f839",
+      "slug": "about-us",
+      "brand": "Miraa Belle",
+      "content_json": "{\"content\":\"string\"}",
+      "is_published": 0,
+      "created_at": "2025-10-21 09:34:13",
+      "updated_at": "2025-10-21 09:34:13"
+    },
+    {
+      "id": "c93b013c-eaad-4aff-80e1-e4cdd918285e",
+      "slug": "about-us",
+      "brand": "Miraa Belle",
+      "content_json": "{\"content\":\"string\"}",
+      "is_published": 0,
+      "created_at": "2025-10-21 09:54:36",
+      "updated_at": "2025-10-21 09:54:36"
+    }
+  ],
+  "about_us": [
+    {
+      "id": 1,
+      "title": "Shine with Elegance",
+      "content": "At Miraa Belle, we believe jewelry should be more than an accessory \u2013 it should be a daily reminder of your quiet power and timeless elegance.\r\n\r\nOur journey began when a mother, balancing dreams and motherhood, envisioned jewelry that reflects a woman\u2019s grace while standing up to the pace of her day. Each piece is thoughtfully designed and crafted with anti-tarnish gold plating, ensuring your favorites remain your favorites for years, not months.\r\n\r\nWe source high-quality materials and work with skilled artisans to bring you collections that whisper luxury yet feel personal, wearable, and versatile. From layered necklaces that complement your coffee runs to statement pieces that sparkle under soft dinner lights, Miraa Belle is here to celebrate you.\r\n\r\nAnd as a mother building a brand with her daughter by her side, every piece carries a promise:\r\n\r\n\u2728 To add a little sparkle from our world to yours.\r\n\r\n\u2728 To remind you that elegance isn\u2019t loud; it\u2019s lasting.\r\n\r\nThank you for choosing to shine with us."
+    }
+  ],
+  "contact_messages": [
+    {
+      "id": 1,
+      "name": "string",
+      "email": "user@example.com",
+      "subject": "string",
+      "message": "stringstri",
+      "created_at": "2025-10-21 11:40:03"
+    },
+    {
+      "id": 2,
+      "name": "jatin",
+      "email": "jatin@gmail.com",
+      "subject": "kjbnknljnpld['pl[ped",
+      "message": "kjbnknljnpld['pl[ped",
+      "created_at": "2025-10-21 11:55:06"
+    },
+    {
+      "id": 3,
+      "name": "aha",
+      "email": "hg@gmail.com",
+      "subject": "qaaaaaaaaaaaaaaa",
+      "message": "qaaaaaaaaaaaaaaa",
+      "created_at": "2025-10-21 18:43:34"
+    }
+  ],
+  "home_pages": [
+    {
+      "id": "3b7f82e2-b664-4bcc-8d24-980dd1fcdb4e",
+      "hero_title": "Welcome to Miraa Belle",
+      "hero_subtitle": "Shine with Elegance",
+      "hero_cta_text": "Shop Now",
+      "hero_cta_link": "/products",
+      "featured_section_title": "Why Choose Us",
+      "content_json": "{\"features\":[{\"icon\":\"\u2728\",\"title\":\"Anti-Tarnish Quality\",\"description\":\"Our jewelry is crafted with anti-tarnish gold plating that keeps your pieces shining for years.\"},{\"icon\":\"\ud83d\udc8e\",\"title\":\"Everyday Elegance\",\"description\":\"Designed for the modern woman who values both style and practicality in her daily life.\"},{\"icon\":\"\ud83c\udf81\",\"title\":\"Perfect Gifts\",\"description\":\"Each piece comes beautifully packaged, making it the perfect gift for yourself or loved ones.\"}],\"announcement\":\"New Collection Coming Soon! Sign up for exclusive early access.\",\"extra\":{}}",
+      "is_active": 1,
+      "created_at": "2025-10-20 13:31:17",
+      "updated_at": "2025-10-20 13:31:17"
+    }
+  ],
+  "orders": [],
+  "product_updated": [
+    {
+      "column1": 0,
+      "title": "Florelle Anti Tarnish Bracelet (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 170.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug8_2025at01_25_49PM.png?v=1755161500"
+    },
+    {
+      "column1": 1,
+      "title": "Dazea Anti Tarnish Bracelet (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 160.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPT_Image_Aug_20_2025_at_06_06_19_PM.png?v=1755693469"
+    },
+    {
+      "column1": 2,
+      "title": "Triluxe Thin Wrist Anti Tarnish Bracelet (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 160.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug8_2025at01_22_53PM.png?v=1755161883"
+    },
+    {
+      "column1": 3,
+      "title": "Infinity Luxe Thin Wrist Anti Tarnish Bracelet (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 160.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPT_Image_Aug_20_2025_at_05_44_31_PM.png?v=1755692212"
+    },
+    {
+      "column1": 4,
+      "title": "Honey Glow Thin Wrist Anti Tarnish Bracelet (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 170.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPT_Image_Aug_20_2025_at_07_28_31_PM.png?v=1755698373"
+    },
+    {
+      "column1": 5,
+      "title": "Frosted Gleam Thin Wrist Anti Tarnish Bracelet (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 170.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPT_Image_Aug_20_2025_at_07_17_48_PM.png?v=1755697816"
+    },
+    {
+      "column1": 6,
+      "title": "White Amour Anti Tarnish Earrings (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 130.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/WhatsAppImage2025-08-13at15.07.42.jpg?v=1755167381"
+    },
+    {
+      "column1": 7,
+      "title": "Star of the Sea Anti Tarnish Earrings (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 110.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug13_2025at04_01_00PM.png?v=1755167887"
+    },
+    {
+      "column1": 8,
+      "title": "Star of the Sea \u2013 Emerald Anti Tarnish Earrings (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 110.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug13_2025at04_08_10PM.png?v=1755168050"
+    },
+    {
+      "column1": 9,
+      "title": "Beach Belle Anti Tarnish Earrings (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 130.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug13_2025at03_29_10PM.png?v=1755168424"
+    },
+    {
+      "column1": 10,
+      "title": "Twin Hearts Anti Tarnish Earrings (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 120.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug8_2025at06_13_18PM.png?v=1755168863"
+    },
+    {
+      "column1": 11,
+      "title": "Green Mist Anti Tarnish Earrings (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 120.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug13_2025at04_04_17PM.png?v=1755169076"
+    },
+    {
+      "column1": 12,
+      "title": "Starfire Anti Tarnish Earrings (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 120.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug13_2025at03_07_54PM.png?v=1755170105"
+    },
+    {
+      "column1": 13,
+      "title": "Golden Strata Anti Tarnish Earrings (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 120.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug13_2025at03_24_55PM.png?v=1755170355"
+    },
+    {
+      "column1": 14,
+      "title": "Lagoon Whisper Anti Tarnish Earrings (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 130.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug13_2025at02_40_32PM.png?v=1755170524"
+    },
+    {
+      "column1": 15,
+      "title": "Eterna Clover \u2013 Black Anti Tarnish Bracelet (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 110.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0552.jpg?v=1757355406"
+    },
+    {
+      "column1": 16,
+      "title": "Luxe Bow Thin Wrist Anti Tarnish Bracelet (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 185.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0561.jpg?v=1757355593"
+    },
+    {
+      "column1": 17,
+      "title": "Blooming Grace Anti Tarnish Bracelet (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 195.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0545.jpg?v=1757355759"
+    },
+    {
+      "column1": 18,
+      "title": "Eterna Clover \u2013 White Anti Tarnish Bracelet (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 110.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0546.jpg?v=1757355913"
+    },
+    {
+      "column1": 19,
+      "title": "Heartsy Thin Wrist Anti Tarnish Bracelet (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 180.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0536.jpg?v=1757356065"
+    },
+    {
+      "column1": 20,
+      "title": "Lustre Clover Anti Tarnish Bracelet (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 175.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0543.jpg?v=1757356361"
+    },
+    {
+      "column1": 21,
+      "title": "Mystic Charm Anti Tarnish Bracelet (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 200.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0540.jpg?v=1757356716"
+    },
+    {
+      "column1": 22,
+      "title": "Noir Clover Anti Tarnish Bracelet (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 185.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0532_19295107-5e45-4d4b-a18f-bc2cb0cc9759.jpg?v=1757356928"
+    },
+    {
+      "column1": 23,
+      "title": "Noir Trio Anti Tarnish Bracelet (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 120.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0555.jpg?v=1757357274"
+    },
+    {
+      "column1": 24,
+      "title": "Radiance Diamond Anti Tarnish Bracelet (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 175.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0550.jpg?v=1757357411"
+    },
+    {
+      "column1": 25,
+      "title": "Duo Dazzle Thin Wrist Anti Tarnish Bracelet (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 185.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0557.jpg?v=1757358084"
+    },
+    {
+      "column1": 26,
+      "title": "Aurora Gem Thin Wrist Anti Tarnish Bracelet (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 175.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/58F44351-8928-4A9B-9B47-98D8F9C4933B.png?v=1757359147"
+    },
+    {
+      "column1": 27,
+      "title": "Eterna Hearts Thin Wrist Anti Tarnish Bracelet (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 185.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0563.jpg?v=1757358383"
+    },
+    {
+      "column1": 28,
+      "title": "Celestia Diamond Anti Tarnish Bracelet (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 190.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0526_5571a983-9d29-40fd-b5dd-8be75205d8c6.jpg?v=1757483186"
+    },
+    {
+      "column1": 29,
+      "title": "Trinity Hearts Anti Tarnish Bracelet (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 120.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0538.jpg?v=1757483799"
+    },
+    {
+      "column1": 30,
+      "title": "Ivory Vine Anti Tarnish Bracelet (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 175.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0542.jpg?v=1757483957"
+    },
+    {
+      "column1": 31,
+      "title": "Marine Radiance Anti Tarnish Earrings (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 125.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0330.jpg?v=1757485475"
+    },
+    {
+      "column1": 32,
+      "title": "Stellar Glow Anti Tarnish Earrings (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 135.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0336.jpg?v=1757485739"
+    },
+    {
+      "column1": 33,
+      "title": "Emerald Heart Hoops (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 135.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/Gemini_Generated_Image_nb3l85nb3l85nb3l.png?v=1757578787"
+    },
+    {
+      "column1": 34,
+      "title": "Ivory Heart Anti Tarnish Earrings (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 150.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0344.jpg?v=1757486052"
+    },
+    {
+      "column1": 35,
+      "title": "Golden Vine Anti Tarnish Earrings (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 140.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPT_Image_Sep_11_2025_at_01_53_34_PM.png?v=1757579045"
+    },
+    {
+      "column1": 36,
+      "title": "Cherry Charm Anti Tarnish Necklace (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 110.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0463_47c0f586-a453-43e8-b2f5-b144cc90f15e.jpg?v=1757514353"
+    },
+    {
+      "column1": 37,
+      "title": "Eterna Rose Anti Tarnish Necklace (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 110.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0469.jpg?v=1757514300"
+    },
+    {
+      "column1": 38,
+      "title": "Whispering Butterfly Anti Tarnish Necklace (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 180.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0472.jpg?v=1757514221"
+    },
+    {
+      "column1": 39,
+      "title": "Molten Heart Anti Tarnish Necklace (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 110.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0475.jpg?v=1757514185"
+    },
+    {
+      "column1": 40,
+      "title": "Golden Amour Set (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Jewelry Sets",
+      "Cost per item": 200.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0359.jpg?v=1757514126"
+    },
+    {
+      "column1": 41,
+      "title": "Emerald Glow Set (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Jewelry Sets",
+      "Cost per item": 169.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0362.jpg?v=1757514055"
+    },
+    {
+      "column1": 42,
+      "title": "Cherry Pop Set (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Jewelry Sets",
+      "Cost per item": 165.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0378.jpg?v=1757514004"
+    },
+    {
+      "column1": 43,
+      "title": "Crystal Heart Set (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Jewelry Sets",
+      "Cost per item": 169.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0384.jpg?v=1757513939"
+    },
+    {
+      "column1": 44,
+      "title": "Open Heart Set (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Jewelry Sets",
+      "Cost per item": 175.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0401.jpg?v=1757513828"
+    },
+    {
+      "column1": 45,
+      "title": "Golden Starfish Cuff (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 175.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_9976_9e9ff7d9-9290-4bd1-bd6f-7388c63fcda1.jpg?v=1757512898"
+    },
+    {
+      "column1": 46,
+      "title": "Golden Butterfly Cuff Set (bracelet + ring) (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 130.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_9992.jpg?v=1757512843"
+    },
+    {
+      "column1": 47,
+      "title": "Infinity Luxe Anti Tarnish Bracelet (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 160.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPT_Image_Aug_20_2025_at_05_44_31_PM.png?v=1755692212"
+    },
+    {
+      "column1": 48,
+      "title": "Orion Shine Anti Tarnish Necklace (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 160.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageJul24_2025at03_02_05PM.png?v=1753784252"
+    },
+    {
+      "column1": 49,
+      "title": "Heart of Grace Anti Tarnish Necklace (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 115.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPT_Image_Aug_1_2025_at_10_51_43_PM.png?v=1754068944"
+    },
+    {
+      "column1": 50,
+      "title": "Elysian Layers Anti Tarnish Necklace (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 190.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageJul17_2025at01_16_11PM.png?v=1752849569"
+    },
+    {
+      "column1": 51,
+      "title": "Petite Hearts Anti Tarnish Necklace (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 150.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageJul17_2025at02_04_56PM.png?v=1752859944"
+    },
+    {
+      "column1": 52,
+      "title": "Butterfly Strings Anti Tarnish Earrings (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 145.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/A64BF93F-35BC-4AD7-9253-464A0595AEC5.png?v=1752860711"
+    },
+    {
+      "column1": 53,
+      "title": "Golden Flow Anti Tarnish Braclete (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 180.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/5BFE0C96-FA1A-4CB9-A466-563F8AD94ACA.png?v=1752867323"
+    },
+    {
+      "column1": 54,
+      "title": "La Rose Anti Tarnish Earrings (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 160.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/WhatsAppImage2025-07-27at22.57.51.jpg?v=1753789198"
+    },
+    {
+      "column1": 55,
+      "title": "M Statement Anti Tarnish Earrings (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 140.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/WhatsAppImage2025-07-27at22.57.53_13.jpg?v=1753789163"
+    },
+    {
+      "column1": 56,
+      "title": "Aurum Luck Anti Tarnish Necklace (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 170.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageJul24_2025at03_11_00PM.png?v=1753783907"
+    },
+    {
+      "column1": 57,
+      "title": "Blush Belle Anti Tarnish Necklace (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 115.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageJul24_2025at04_07_38PM.png?v=1753783964"
+    },
+    {
+      "column1": 58,
+      "title": "Heart of Grace Anti Tarnish Necklace (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 115.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPT_Image_Aug_1_2025_at_10_51_43_PM.png?v=1754068944"
+    },
+    {
+      "column1": 59,
+      "title": "Orion Shine Anti Tarnish Necklace (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 160.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageJul24_2025at03_02_05PM.png?v=1753784252"
+    },
+    {
+      "column1": 60,
+      "title": "Protectra Thin Wrist Anti Tarnish Bracelet (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 160.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug8_2025at02_10_44PM.png?v=1755163056"
+    },
+    {
+      "column1": 61,
+      "title": "Nova Belle Anti Tarnish Bracelet (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 155.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug3_2025at12_29_46AM.png?v=1755163584"
+    },
+    {
+      "column1": 62,
+      "title": "Luna Ros\u00e9 Anti Tarnish Earrings (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 130.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug13_2025at02_48_30PM.png?v=1755170455"
+    },
+    {
+      "column1": 63,
+      "title": "Golden Drops Anti Tarnish Necklace(1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 105.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/2742FB40-1E4E-432A-BBD5-4D087465EFE4.png?v=1753000017"
+    },
+    {
+      "column1": 64,
+      "title": "Iris Bloom Anti Tarnish Necklace (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 120.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/D5CAB86F-8F8B-4260-82CF-51D00BF81C97.png?v=1753812869"
+    },
+    {
+      "column1": 65,
+      "title": "Love Links Anti Tarnish Braclete (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 135.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/9AAD5193-1A37-4654-805C-38CCCC9374C0.png?v=1752859722"
+    },
+    {
+      "column1": 66,
+      "title": "Dainty Bloom Anti Tarnish Braclete (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 150.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/6e22ba8e-50f4-4fa8-8b80-a4c7b57ba48a.jpg?v=1752861248"
+    },
+    {
+      "column1": 67,
+      "title": "Black & Shine Anti Tarnish Braclete (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 135.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/162395E1-482B-4DB5-977A-5E48797954BF.png?v=1752867121"
+    },
+    {
+      "column1": 68,
+      "title": "Black & White Clover Anti Tarnish Braclete (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 100.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/WhatsApp_Image_2025-07-29_at_12.35.02_PM.jpg?v=1753788939"
+    },
+    {
+      "column1": 69,
+      "title": "White Clover Anti Tarnish Bracelet (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 100.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/WhatsAppImage2025-07-27at2.31.46PM_1.jpg?v=1753783085"
+    },
+    {
+      "column1": 70,
+      "title": "Day & Night Anti Tarnish Earrings (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 85.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/WhatsAppImage2025-07-27at22.57.53_2.jpg?v=1753789243"
+    },
+    {
+      "column1": 71,
+      "title": "Zyra Chain Anti Tarnish Necklace (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 65.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageJul24_2025at02_23_29PM.png?v=1753784344"
+    },
+    {
+      "column1": 72,
+      "title": "Aqua Belle Anti Tarnish Necklace (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 90.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug13_2025at01_53_14PM.png?v=1755155345"
+    },
+    {
+      "column1": 73,
+      "title": "Meadow Heart Anti Tarnish Earrings (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 100.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug13_2025at03_57_14PM.png?v=1755169539"
+    },
+    {
+      "column1": 74,
+      "title": "Golden Tassel Glow Anti Tarnish Earrings (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 70.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/Gemini_Generated_Image_y664d0y664d0y664.png?v=1757578011"
+    },
+    {
+      "column1": 75,
+      "title": "Gilded Ripple Anti Tarnish Earrings (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 65.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPT_Image_Sep_11_2025_at_01_50_10_PM.png?v=1757578886"
+    },
+    {
+      "column1": 76,
+      "title": "Gilded Lattice Anti Tarnish Earrings (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 65.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/Gemini_Generated_Image_b6puhyb6puhyb6pu.png?v=1757578749"
+    },
+    {
+      "column1": 77,
+      "title": "Golden Hearts Hoop (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 45.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0484.jpg?v=1757488594"
+    },
+    {
+      "column1": 78,
+      "title": "Golden Bead Hoops (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 45.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0517.jpg?v=1757489341"
+    },
+    {
+      "column1": 79,
+      "title": "Molten Glow Hoops (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 45.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0486.jpg?v=1757492223"
+    },
+    {
+      "column1": 80,
+      "title": "Lunar Glow Hoops (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 45.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0494.jpg?v=1757492155"
+    },
+    {
+      "column1": 81,
+      "title": "Twist of Love Hoops (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 45.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0498.jpg?v=1757492113"
+    },
+    {
+      "column1": 82,
+      "title": "Solar Glow Hoops (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 45.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0500.jpg?v=1757492049"
+    },
+    {
+      "column1": 83,
+      "title": "Aurora Hoops (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 45.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0503.jpg?v=1757491889"
+    },
+    {
+      "column1": 84,
+      "title": "Eterna Heart Hoops (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 45.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0506.jpg?v=1757491835"
+    },
+    {
+      "column1": 85,
+      "title": "Golden Wave Hoops (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 45.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0511.jpg?v=1757491770"
+    },
+    {
+      "column1": 86,
+      "title": "Golden Laurel Hoops (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 45.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0514.jpg?v=1757491718"
+    },
+    {
+      "column1": 87,
+      "title": "Golden Cascade Cuff (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 85.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_9897.jpg?v=1757513499"
+    },
+    {
+      "column1": 88,
+      "title": "Golden Weave Cuff (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 95.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_9905.jpg?v=1757513468"
+    },
+    {
+      "column1": 89,
+      "title": "Golden Symphony Cuff (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 95.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_9935.jpg?v=1757513435"
+    },
+    {
+      "column1": 90,
+      "title": "Regal Wire Cuff - GOLD (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 80.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_9952_e31b0b75-fe7d-4b30-aa3f-45d156a5c9c9.jpg?v=1757513295"
+    },
+    {
+      "column1": 91,
+      "title": "Regal Wire Cuff - Silver (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 80.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_9952.jpg?v=1757513261"
+    },
+    {
+      "column1": 92,
+      "title": "Majestic Glow Cuff (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 85.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_9955.jpg?v=1757513228"
+    },
+    {
+      "column1": 93,
+      "title": "Hammered Glow Cuff (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 100.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_9961_c140535d-c167-4030-ae05-2b050cfeef08.jpg?v=1757513145"
+    },
+    {
+      "column1": 94,
+      "title": "Lustre Loops (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 100.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/A026A4EB-036F-457E-8658-22832D5DBBBE.jpg?v=1757570520"
+    },
+    {
+      "column1": 95,
+      "title": "Silver stretchable bracelets [Set of 5] (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 50.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/98ADE5A0-8BF9-4DE2-A1F0-5180D4AC50B0.jpg?v=1759561131"
+    },
+    {
+      "column1": 96,
+      "title": "Gold stretchable bracelets [Set of 5] (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 50.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/A99F60A8-EC4C-4147-A648-BB6F2715A638.jpg?v=1759561835"
+    },
+    {
+      "column1": 97,
+      "title": "Multi colour stretchable bracelets [Set of 5] (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 50.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/8D9912CB-7B12-434E-8640-110AB201DD58.jpg?v=1759561131"
+    },
+    {
+      "column1": 98,
+      "title": "Triangle Dangles (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 45.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ae5b849c-685c-43bd-b41f-20795f19f5d8.jpg?v=1752860657"
+    },
+    {
+      "column1": 99,
+      "title": "Ember Gold Anti Tarnish Bracelet (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 100.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/WhatsAppImage2025-07-28at12.26.32_1.jpg?v=1753782898"
+    },
+    {
+      "column1": 100,
+      "title": "Golden Mirage Anti Tarnish Earrings (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 100.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/WhatsApp_Image_2025-07-27_at_22.57.52_4.jpg?v=1753789224"
+    },
+    {
+      "column1": 101,
+      "title": "Gilded Petals Anti Tarnish Earrings (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 75.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/C3163E39-CAD7-42CA-98B6-50D9F4327859.png?v=1752858845"
+    },
+    {
+      "column1": 102,
+      "title": "Twin Butterfly Cuff Anti Tarnish Braclete (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 140.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/02a4d241-94f3-4555-9b0f-d33c065854f0.jpg?v=1752861004"
+    },
+    {
+      "column1": 103,
+      "title": "Lunara Anti Tarnish Necklace (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 250.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0478.jpg?v=1757572333"
+    },
+    {
+      "column1": 104,
+      "title": "Helix Anti Tarnish Braclete (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 240.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageJul5_2025_01_11_05AM.png?v=1751881206"
+    },
+    {
+      "column1": 105,
+      "title": "Luxe Bow Heart Set (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Jewelry Sets",
+      "Cost per item": 250.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0397.jpg?v=1757513896"
+    },
+    {
+      "column1": 106,
+      "title": "Eterna Solitaire Set (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Jewelry Sets",
+      "Cost per item": 245.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0410.jpg?v=1757513753"
+    },
+    {
+      "column1": 107,
+      "title": "Mystic Eye Set (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Jewelry Sets",
+      "Cost per item": 290.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0412.jpg?v=1757513668"
+    },
+    {
+      "column1": 108,
+      "title": "Noir bijoux set (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Jewelry Sets",
+      "Cost per item": 290.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0418.jpg?v=1757513560"
+    },
+    {
+      "column1": 109,
+      "title": "Everyday Luxe Trio (1599)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 330.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/1.png?v=1757573717"
+    },
+    {
+      "column1": 110,
+      "title": "Infinite Aura Anti Tarnish Bracelet (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 160.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPT_Image_Aug_20_2025_at_06_11_08_PM.png?v=1755693731"
+    },
+    {
+      "column1": 111,
+      "title": "Florelle Anti Tarnish Bracelet (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 170.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug8_2025at01_25_49PM.png?v=1755161500"
+    },
+    {
+      "column1": 112,
+      "title": "Dazea Anti Tarnish Bracelet (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 160.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPT_Image_Aug_20_2025_at_06_06_19_PM.png?v=1755693469"
+    },
+    {
+      "column1": 113,
+      "title": "Triluxe Thin Wrist Anti Tarnish Bracelet (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 160.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug8_2025at01_22_53PM.png?v=1755161883"
+    },
+    {
+      "column1": 114,
+      "title": "Infinity Luxe Thin Wrist Anti Tarnish Bracelet (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 160.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPT_Image_Aug_20_2025_at_05_44_31_PM.png?v=1755692212"
+    },
+    {
+      "column1": 115,
+      "title": "Honey Glow Thin Wrist Anti Tarnish Bracelet (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 170.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPT_Image_Aug_20_2025_at_07_28_31_PM.png?v=1755698373"
+    },
+    {
+      "column1": 116,
+      "title": "Frosted Gleam Thin Wrist Anti Tarnish Bracelet (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 170.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPT_Image_Aug_20_2025_at_07_17_48_PM.png?v=1755697816"
+    },
+    {
+      "column1": 117,
+      "title": "Protectra Thin Wrist Anti Tarnish Bracelet (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 160.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug8_2025at02_10_44PM.png?v=1755163056"
+    },
+    {
+      "column1": 118,
+      "title": "Iconia Anti Tarnish Bracelet (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 225.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/WhatsAppImage2025-08-03at2.03.50PM_1.jpg?v=1755163469"
+    },
+    {
+      "column1": 119,
+      "title": "Nova Belle Anti Tarnish Bracelet (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 155.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug3_2025at12_29_46AM.png?v=1755163584"
+    },
+    {
+      "column1": 120,
+      "title": "Nova Belle Anti Tarnish Bracelet (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 155.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug3_2025at12_29_46AM.png?v=1755163584"
+    },
+    {
+      "column1": 121,
+      "title": "White Amour Anti Tarnish Earrings (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 130.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/WhatsAppImage2025-08-13at15.07.42.jpg?v=1755167381"
+    },
+    {
+      "column1": 122,
+      "title": "Star of the Sea Anti Tarnish Earrings (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 110.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug13_2025at04_01_00PM.png?v=1755167887"
+    },
+    {
+      "column1": 123,
+      "title": "Star of the Sea \u2013 Emerald Anti Tarnish Earrings (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 110.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug13_2025at04_08_10PM.png?v=1755168050"
+    },
+    {
+      "column1": 124,
+      "title": "Beach Belle Anti Tarnish Earrings (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 130.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug13_2025at03_29_10PM.png?v=1755168424"
+    },
+    {
+      "column1": 125,
+      "title": "Twin Hearts Anti Tarnish Earrings (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 120.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug8_2025at06_13_18PM.png?v=1755168863"
+    },
+    {
+      "column1": 126,
+      "title": "Meadow Heart Anti Tarnish Earrings (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 100.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug13_2025at03_57_14PM.png?v=1755169539"
+    },
+    {
+      "column1": 127,
+      "title": "Starfire Anti Tarnish Earrings (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 120.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug13_2025at03_07_54PM.png?v=1755170105"
+    },
+    {
+      "column1": 128,
+      "title": "Green Mist Anti Tarnish Earrings (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 120.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug13_2025at04_04_17PM.png?v=1755169076"
+    },
+    {
+      "column1": 129,
+      "title": "Everyday Hearts Anti Tarnish Earrings (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 90.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug13_2025at02_32_55PM.png?v=1755170235"
+    },
+    {
+      "column1": 130,
+      "title": "Golden Strata Anti Tarnish Earrings (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 120.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug13_2025at03_24_55PM.png?v=1755170355"
+    },
+    {
+      "column1": 131,
+      "title": "Luna Ros\u00e9 Anti Tarnish Earrings (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 130.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug13_2025at02_48_30PM.png?v=1755170455"
+    },
+    {
+      "column1": 132,
+      "title": "Lagoon Whisper Anti Tarnish Earrings (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 130.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug13_2025at02_40_32PM.png?v=1755170524"
+    },
+    {
+      "column1": 133,
+      "title": "Eterna Clover \u2013 Black Anti Tarnish Bracelet (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 110.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0552.jpg?v=1757355406"
+    },
+    {
+      "column1": 134,
+      "title": "Luxe Bow Thin Wrist Anti Tarnish Bracelet (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 185.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0561.jpg?v=1757355593"
+    },
+    {
+      "column1": 135,
+      "title": "Blooming Grace Anti Tarnish Bracelet (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 195.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0545.jpg?v=1757355759"
+    },
+    {
+      "column1": 136,
+      "title": "Eterna Clover \u2013 White Anti Tarnish Bracelet (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 110.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0546.jpg?v=1757355913"
+    },
+    {
+      "column1": 137,
+      "title": "Heartsy Thin Wrist Anti Tarnish Bracelet (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 180.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0536.jpg?v=1757356065"
+    },
+    {
+      "column1": 138,
+      "title": "Lustre Clover Anti Tarnish Bracelet (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 175.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0543.jpg?v=1757356361"
+    },
+    {
+      "column1": 139,
+      "title": "Mystic Charm Anti Tarnish Bracelet (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 200.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0540.jpg?v=1757356716"
+    },
+    {
+      "column1": 140,
+      "title": "Noir Trio Anti Tarnish Bracelet (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 120.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0555.jpg?v=1757357274"
+    },
+    {
+      "column1": 141,
+      "title": "Radiance Diamond Anti Tarnish Bracelet (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 175.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0550.jpg?v=1757357411"
+    },
+    {
+      "column1": 142,
+      "title": "Duo Dazzle Thin Wrist Anti Tarnish Bracelet (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 185.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0557.jpg?v=1757358084"
+    },
+    {
+      "column1": 143,
+      "title": "Aurora Gem Thin Wrist Anti Tarnish Bracelet (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 175.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/58F44351-8928-4A9B-9B47-98D8F9C4933B.png?v=1757359147"
+    },
+    {
+      "column1": 144,
+      "title": "Eterna Hearts Thin Wrist Anti Tarnish Bracelet (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 185.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0563.jpg?v=1757358383"
+    },
+    {
+      "column1": 145,
+      "title": "Celestia Diamond Anti Tarnish Bracelet (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 190.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0526_5571a983-9d29-40fd-b5dd-8be75205d8c6.jpg?v=1757483186"
+    },
+    {
+      "column1": 146,
+      "title": "Trinity Hearts Anti Tarnish Bracelet (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 120.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0538.jpg?v=1757483799"
+    },
+    {
+      "column1": 147,
+      "title": "Ivory Vine Anti Tarnish Bracelet (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 175.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0542.jpg?v=1757483957"
+    },
+    {
+      "column1": 148,
+      "title": "Marine Radiance Anti Tarnish Earrings (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 125.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0330.jpg?v=1757485475"
+    },
+    {
+      "column1": 149,
+      "title": "Stellar Glow Anti Tarnish Earrings (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 135.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0336.jpg?v=1757485739"
+    },
+    {
+      "column1": 150,
+      "title": "Emerald Heart Hoops (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 135.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/Gemini_Generated_Image_nb3l85nb3l85nb3l.png?v=1757578787"
+    },
+    {
+      "column1": 151,
+      "title": "Ivory Heart Anti Tarnish Earrings (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 150.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0344.jpg?v=1757486052"
+    },
+    {
+      "column1": 152,
+      "title": "Golden Tassel Glow Anti Tarnish Earrings (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 70.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/Gemini_Generated_Image_y664d0y664d0y664.png?v=1757578011"
+    },
+    {
+      "column1": 153,
+      "title": "Golden Vine Anti Tarnish Earrings (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 140.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPT_Image_Sep_11_2025_at_01_53_34_PM.png?v=1757579045"
+    },
+    {
+      "column1": 154,
+      "title": "Golden Hearts Hoop (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 45.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0484.jpg?v=1757488594"
+    },
+    {
+      "column1": 155,
+      "title": "Gilded Lattice Anti Tarnish Earrings (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 65.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/Gemini_Generated_Image_b6puhyb6puhyb6pu.png?v=1757578749"
+    },
+    {
+      "column1": 156,
+      "title": "Golden Bead Hoops (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 45.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0517.jpg?v=1757489341"
+    },
+    {
+      "column1": 157,
+      "title": "Molten Glow Hoops (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 45.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0486.jpg?v=1757492223"
+    },
+    {
+      "column1": 158,
+      "title": "Lunar Glow Hoops (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 45.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0494.jpg?v=1757492155"
+    },
+    {
+      "column1": 159,
+      "title": "Twist of Love Hoops (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 45.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0498.jpg?v=1757492113"
+    },
+    {
+      "column1": 160,
+      "title": "Solar Glow Hoops (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 45.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0500.jpg?v=1757492049"
+    },
+    {
+      "column1": 161,
+      "title": "Aurora Hoops (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 45.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0503.jpg?v=1757491889"
+    },
+    {
+      "column1": 162,
+      "title": "Eterna Heart Hoops (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 45.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0506.jpg?v=1757491835"
+    },
+    {
+      "column1": 163,
+      "title": "Golden Wave Hoops",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 45.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0511.jpg?v=1757491770"
+    },
+    {
+      "column1": 164,
+      "title": "Golden Laurel Hoops",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 45.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0514.jpg?v=1757491718"
+    },
+    {
+      "column1": 165,
+      "title": "Cherry Charm Anti Tarnish Necklace (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 110.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0463_47c0f586-a453-43e8-b2f5-b144cc90f15e.jpg?v=1757514353"
+    },
+    {
+      "column1": 166,
+      "title": "Eterna Rose Anti Tarnish Necklace (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 110.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0469.jpg?v=1757514300"
+    },
+    {
+      "column1": 167,
+      "title": "Whispering Butterfly Anti Tarnish Necklace (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 180.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0472.jpg?v=1757514221"
+    },
+    {
+      "column1": 168,
+      "title": "Molten Heart Anti Tarnish Necklace (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 110.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0475.jpg?v=1757514185"
+    },
+    {
+      "column1": 169,
+      "title": "Molten Heart Anti Tarnish Necklace (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 110.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0475.jpg?v=1757514185"
+    },
+    {
+      "column1": 170,
+      "title": "Golden Amour Set (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Jewelry Sets",
+      "Cost per item": 200.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0359.jpg?v=1757514126"
+    },
+    {
+      "column1": 171,
+      "title": "Emerald Glow Set (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Jewelry Sets",
+      "Cost per item": 169.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0362.jpg?v=1757514055"
+    },
+    {
+      "column1": 172,
+      "title": "Cherry Pop Set (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Jewelry Sets",
+      "Cost per item": 165.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0378.jpg?v=1757514004"
+    },
+    {
+      "column1": 173,
+      "title": "Crystal Heart Set (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Jewelry Sets",
+      "Cost per item": 169.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0384.jpg?v=1757513939"
+    },
+    {
+      "column1": 174,
+      "title": "Open Heart Set (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Jewelry Sets",
+      "Cost per item": 175.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0401.jpg?v=1757513828"
+    },
+    {
+      "column1": 175,
+      "title": "Golden Cascade Cuff (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 85.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_9897.jpg?v=1757513499"
+    },
+    {
+      "column1": 176,
+      "title": "Golden Weave Cuff (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 95.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_9905.jpg?v=1757513468"
+    },
+    {
+      "column1": 177,
+      "title": "Golden Symphony Cuff (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 95.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_9935.jpg?v=1757513435"
+    },
+    {
+      "column1": 178,
+      "title": "Regal Wire Cuff - GOLD (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 80.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_9952_e31b0b75-fe7d-4b30-aa3f-45d156a5c9c9.jpg?v=1757513295"
+    },
+    {
+      "column1": 179,
+      "title": "Regal Wire Cuff - Silver (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 80.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_9952.jpg?v=1757513261"
+    },
+    {
+      "column1": 180,
+      "title": "Majestic Glow Cuff (Copy)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 85.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_9955.jpg?v=1757513228"
+    },
+    {
+      "column1": 181,
+      "title": "Hammered Glow Cuff (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 100.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_9961_c140535d-c167-4030-ae05-2b050cfeef08.jpg?v=1757513145"
+    },
+    {
+      "column1": 182,
+      "title": "Lustre Loops (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 100.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/A026A4EB-036F-457E-8658-22832D5DBBBE.jpg?v=1757570520"
+    },
+    {
+      "column1": 183,
+      "title": "Golden Butterfly Cuff Set (bracelet + ring) (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 130.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_9992.jpg?v=1757512843"
+    },
+    {
+      "column1": 184,
+      "title": "Infinity Luxe Anti Tarnish Bracelet ((1199))",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 160.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPT_Image_Aug_20_2025_at_05_44_31_PM.png?v=1755692212"
+    },
+    {
+      "column1": 185,
+      "title": "Silver stretchable bracelets [Set of 5] (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 50.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/98ADE5A0-8BF9-4DE2-A1F0-5180D4AC50B0.jpg?v=1759561131"
+    },
+    {
+      "column1": 186,
+      "title": "Gold stretchable bracelets [Set of 5] (Copy)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 50.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/A99F60A8-EC4C-4147-A648-BB6F2715A638.jpg?v=1759561835"
+    },
+    {
+      "column1": 187,
+      "title": "Multi colour stretchable bracelets [Set of 5] (1199 Offer)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 50.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/8D9912CB-7B12-434E-8640-110AB201DD58.jpg?v=1759561131"
+    },
+    {
+      "column1": 188,
+      "title": "Multi colour stretchable bracelets [Set of 5]",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 50.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/8D9912CB-7B12-434E-8640-110AB201DD58.jpg?v=1759561131"
+    },
+    {
+      "column1": 189,
+      "title": "Gold stretchable bracelets [Set of 5]",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 50.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/A99F60A8-EC4C-4147-A648-BB6F2715A638.jpg?v=1759561835"
+    },
+    {
+      "column1": 190,
+      "title": "Silver stretchable bracelets [Set of 5]",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 50.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/98ADE5A0-8BF9-4DE2-A1F0-5180D4AC50B0.jpg?v=1759561131"
+    },
+    {
+      "column1": 191,
+      "title": "Everyday Luxe Trio",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 330.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/1.png?v=1757573717"
+    },
+    {
+      "column1": 192,
+      "title": "Infinity Luxe Anti Tarnish Bracelet",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 160.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPT_Image_Aug_20_2025_at_05_44_31_PM.png?v=1755692212"
+    },
+    {
+      "column1": 193,
+      "title": "Serene Shield Gold Thin Wrist Anti Tarnish Braclete",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 160.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/F0DB6329-1800-4D39-9C32-0A2FDE0ABF0D.png?v=1751883264"
+    },
+    {
+      "column1": 194,
+      "title": "Golden Blossom Cuff (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 175.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_9996.jpg?v=1757512807"
+    },
+    {
+      "column1": 195,
+      "title": "Golden Butterfly Cuff Set (bracelet + ring)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 130.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_9992.jpg?v=1757512843"
+    },
+    {
+      "column1": 196,
+      "title": "Golden Starfish Cuff",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 175.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_9976_9e9ff7d9-9290-4bd1-bd6f-7388c63fcda1.jpg?v=1757512898"
+    },
+    {
+      "column1": 197,
+      "title": "Lustre Loops",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 100.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/A026A4EB-036F-457E-8658-22832D5DBBBE.jpg?v=1757570520"
+    },
+    {
+      "column1": 198,
+      "title": "Hammered Glow Cuff",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 100.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_9961_c140535d-c167-4030-ae05-2b050cfeef08.jpg?v=1757513145"
+    },
+    {
+      "column1": 199,
+      "title": "Majestic Glow Cuff",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 85.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_9955.jpg?v=1757513228"
+    },
+    {
+      "column1": 200,
+      "title": "Regal Wire Cuff - Silver",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 80.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_9952.jpg?v=1757513261"
+    },
+    {
+      "column1": 201,
+      "title": "Regal Wire Cuff - GOLD",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 80.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_9952_e31b0b75-fe7d-4b30-aa3f-45d156a5c9c9.jpg?v=1757513295"
+    },
+    {
+      "column1": 202,
+      "title": "Golden Empire Cuff (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 100.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_9942.jpg?v=1757513405"
+    },
+    {
+      "column1": 203,
+      "title": "Golden Symphony Cuff",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 95.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_9935.jpg?v=1757513435"
+    },
+    {
+      "column1": 204,
+      "title": "Golden Weave Cuff",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 95.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_9905.jpg?v=1757513468"
+    },
+    {
+      "column1": 205,
+      "title": "Golden Cascade Cuff",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 85.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_9897.jpg?v=1757513499"
+    },
+    {
+      "column1": 206,
+      "title": "Noir bijoux set",
+      "Product Category": "Apparel & Accessories > Jewelry > Jewelry Sets",
+      "Cost per item": 290.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0418.jpg?v=1757513560"
+    },
+    {
+      "column1": 207,
+      "title": "Mystic Eye Set",
+      "Product Category": "Apparel & Accessories > Jewelry > Jewelry Sets",
+      "Cost per item": 290.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0412.jpg?v=1757513668"
+    },
+    {
+      "column1": 208,
+      "title": "Eterna Solitaire Set",
+      "Product Category": "Apparel & Accessories > Jewelry > Jewelry Sets",
+      "Cost per item": 245.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0410.jpg?v=1757513753"
+    },
+    {
+      "column1": 209,
+      "title": "Open Heart Set",
+      "Product Category": "Apparel & Accessories > Jewelry > Jewelry Sets",
+      "Cost per item": 175.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0401.jpg?v=1757513828"
+    },
+    {
+      "column1": 210,
+      "title": "Luxe Bow Heart Set",
+      "Product Category": "Apparel & Accessories > Jewelry > Jewelry Sets",
+      "Cost per item": 250.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0397.jpg?v=1757513896"
+    },
+    {
+      "column1": 211,
+      "title": "Crystal Heart Set",
+      "Product Category": "Apparel & Accessories > Jewelry > Jewelry Sets",
+      "Cost per item": 169.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0384.jpg?v=1757513939"
+    },
+    {
+      "column1": 212,
+      "title": "Cherry Pop Set",
+      "Product Category": "Apparel & Accessories > Jewelry > Jewelry Sets",
+      "Cost per item": 165.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0378.jpg?v=1757514004"
+    },
+    {
+      "column1": 213,
+      "title": "Emerald Glow Set",
+      "Product Category": "Apparel & Accessories > Jewelry > Jewelry Sets",
+      "Cost per item": 169.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0362.jpg?v=1757514055"
+    },
+    {
+      "column1": 214,
+      "title": "Golden Amour Set",
+      "Product Category": "Apparel & Accessories > Jewelry > Jewelry Sets",
+      "Cost per item": 200.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0359.jpg?v=1757514126"
+    },
+    {
+      "column1": 215,
+      "title": "Molten Heart Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 110.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0475.jpg?v=1757514185"
+    },
+    {
+      "column1": 216,
+      "title": "Whispering Butterfly Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 180.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0472.jpg?v=1757514221"
+    },
+    {
+      "column1": 217,
+      "title": "Eterna Rose Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 110.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0469.jpg?v=1757514300"
+    },
+    {
+      "column1": 218,
+      "title": "Cherry Charm Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 110.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0463_47c0f586-a453-43e8-b2f5-b144cc90f15e.jpg?v=1757514353"
+    },
+    {
+      "column1": 219,
+      "title": "Golden Laurel Hoops",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 45.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0514.jpg?v=1757491718"
+    },
+    {
+      "column1": 220,
+      "title": "Golden Wave Hoops",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 45.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0511.jpg?v=1757491770"
+    },
+    {
+      "column1": 221,
+      "title": "Eterna Heart Hoops",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 45.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0506.jpg?v=1757491835"
+    },
+    {
+      "column1": 222,
+      "title": "Aurora Hoops",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 45.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0503.jpg?v=1757491889"
+    },
+    {
+      "column1": 223,
+      "title": "Solar Glow Hoops",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 45.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0500.jpg?v=1757492049"
+    },
+    {
+      "column1": 224,
+      "title": "Twist of Love Hoops",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 45.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0498.jpg?v=1757492113"
+    },
+    {
+      "column1": 225,
+      "title": "Lunar Glow Hoops",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 45.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0494.jpg?v=1757492155"
+    },
+    {
+      "column1": 226,
+      "title": "Molten Glow Hoops",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 45.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0486.jpg?v=1757492223"
+    },
+    {
+      "column1": 227,
+      "title": "Golden Bead Hoops",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 45.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0517.jpg?v=1757489341"
+    },
+    {
+      "column1": 228,
+      "title": "Golden Hearts Hoop",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 45.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0484.jpg?v=1757488594"
+    },
+    {
+      "column1": 229,
+      "title": "Gilded Lattice Anti Tarnish Earrings",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 65.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/Gemini_Generated_Image_b6puhyb6puhyb6pu.png?v=1757578749"
+    },
+    {
+      "column1": 230,
+      "title": "Gilded Ripple Anti Tarnish Earrings",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 65.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPT_Image_Sep_11_2025_at_01_50_10_PM.png?v=1757578886"
+    },
+    {
+      "column1": 231,
+      "title": "Golden Vine Anti Tarnish Earrings",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 140.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPT_Image_Sep_11_2025_at_01_53_34_PM.png?v=1757579045"
+    },
+    {
+      "column1": 232,
+      "title": "Golden Tassel Glow Anti Tarnish Earrings",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 70.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/Gemini_Generated_Image_y664d0y664d0y664.png?v=1757578011"
+    },
+    {
+      "column1": 233,
+      "title": "Ivory Heart Anti Tarnish Earrings",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 150.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0344.jpg?v=1757486052"
+    },
+    {
+      "column1": 234,
+      "title": "Emerald Heart Hoops",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 135.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/Gemini_Generated_Image_nb3l85nb3l85nb3l.png?v=1757578787"
+    },
+    {
+      "column1": 235,
+      "title": "Stellar Glow Anti Tarnish Earrings",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 135.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0336.jpg?v=1757485739"
+    },
+    {
+      "column1": 236,
+      "title": "Marine Radiance Anti Tarnish Earrings",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 125.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0330.jpg?v=1757485475"
+    },
+    {
+      "column1": 237,
+      "title": "Ivory Vine Anti Tarnish Bracelet",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 175.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0542.jpg?v=1757483957"
+    },
+    {
+      "column1": 238,
+      "title": "Trinity Hearts Anti Tarnish Bracelet",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 120.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0538.jpg?v=1757483799"
+    },
+    {
+      "column1": 239,
+      "title": "Celestia Diamond Anti Tarnish Bracelet",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 190.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0526_5571a983-9d29-40fd-b5dd-8be75205d8c6.jpg?v=1757483186"
+    },
+    {
+      "column1": 240,
+      "title": "Eterna Hearts Thin Wrist Anti Tarnish Bracelet",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 185.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0563.jpg?v=1757358383"
+    },
+    {
+      "column1": 241,
+      "title": "Aurora Gem Thin Wrist Anti Tarnish Bracelet",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 175.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/58F44351-8928-4A9B-9B47-98D8F9C4933B.png?v=1757359147"
+    },
+    {
+      "column1": 242,
+      "title": "Duo Dazzle Thin Wrist Anti Tarnish Bracelet",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 185.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0557.jpg?v=1757358084"
+    },
+    {
+      "column1": 243,
+      "title": "Radiance Diamond Anti Tarnish Bracelet",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 175.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0550.jpg?v=1757357411"
+    },
+    {
+      "column1": 244,
+      "title": "Noir Trio Anti Tarnish Bracelet",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 120.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0555.jpg?v=1757357274"
+    },
+    {
+      "column1": 245,
+      "title": "Noir Clover Anti Tarnish Bracelet",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 185.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0532_19295107-5e45-4d4b-a18f-bc2cb0cc9759.jpg?v=1757356928"
+    },
+    {
+      "column1": 246,
+      "title": "Mystic Charm Anti Tarnish Bracelet",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 200.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0540.jpg?v=1757356716"
+    },
+    {
+      "column1": 247,
+      "title": "Lustre Clover Anti Tarnish Bracelet",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 175.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0543.jpg?v=1757356361"
+    },
+    {
+      "column1": 248,
+      "title": "Heartsy Thin Wrist Anti Tarnish Bracelet",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 180.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0536.jpg?v=1757356065"
+    },
+    {
+      "column1": 249,
+      "title": "Eterna Clover \u2013 White Anti Tarnish Bracelet",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 110.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0546.jpg?v=1757355913"
+    },
+    {
+      "column1": 250,
+      "title": "Blooming Grace Anti Tarnish Bracelet",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 195.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0545.jpg?v=1757355759"
+    },
+    {
+      "column1": 251,
+      "title": "Luxe Bow Thin Wrist Anti Tarnish Bracelet",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 185.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0561.jpg?v=1757355593"
+    },
+    {
+      "column1": 252,
+      "title": "Eterna Clover \u2013 Black Anti Tarnish Bracelet",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 110.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0552.jpg?v=1757355406"
+    },
+    {
+      "column1": 253,
+      "title": "Lagoon Whisper Anti Tarnish Earrings",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 130.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug13_2025at02_40_32PM.png?v=1755170524"
+    },
+    {
+      "column1": 254,
+      "title": "Luna Ros\u00e9 Anti Tarnish Earrings",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 130.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug13_2025at02_48_30PM.png?v=1755170455"
+    },
+    {
+      "column1": 255,
+      "title": "Golden Strata Anti Tarnish Earrings",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 120.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug13_2025at03_24_55PM.png?v=1755170355"
+    },
+    {
+      "column1": 256,
+      "title": "Everyday Hearts Anti Tarnish Earrings (1199)",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 90.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug13_2025at02_32_55PM.png?v=1755170235"
+    },
+    {
+      "column1": 257,
+      "title": "Starfire Anti Tarnish Earrings",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 120.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug13_2025at03_07_54PM.png?v=1755170105"
+    },
+    {
+      "column1": 258,
+      "title": "Meadow Heart Anti Tarnish Earrings",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 100.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug13_2025at03_57_14PM.png?v=1755169539"
+    },
+    {
+      "column1": 259,
+      "title": "Green Mist Anti Tarnish Earrings",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 120.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug13_2025at04_04_17PM.png?v=1755169076"
+    },
+    {
+      "column1": 260,
+      "title": "Twin Hearts Anti Tarnish Earrings",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 120.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug8_2025at06_13_18PM.png?v=1755168863"
+    },
+    {
+      "column1": 261,
+      "title": "Beach Belle Anti Tarnish Earrings",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 130.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug13_2025at03_29_10PM.png?v=1755168424"
+    },
+    {
+      "column1": 262,
+      "title": "Star of the Sea \u2013 Emerald Anti Tarnish Earrings",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 110.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug13_2025at04_08_10PM.png?v=1755168050"
+    },
+    {
+      "column1": 263,
+      "title": "Star of the Sea Anti Tarnish Earrings",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 110.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug13_2025at04_01_00PM.png?v=1755167887"
+    },
+    {
+      "column1": 264,
+      "title": "White Amour Anti Tarnish Earrings",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 130.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/WhatsAppImage2025-08-13at15.07.42.jpg?v=1755167381"
+    },
+    {
+      "column1": 265,
+      "title": "Nova Belle Anti Tarnish Bracelet",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 155.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug3_2025at12_29_46AM.png?v=1755163584"
+    },
+    {
+      "column1": 266,
+      "title": "Iconia Anti Tarnish Bracelet",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 225.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/WhatsAppImage2025-08-03at2.03.50PM_1.jpg?v=1755163469"
+    },
+    {
+      "column1": 267,
+      "title": "Protectra Thin Wrist Anti Tarnish Bracelet",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 160.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug8_2025at02_10_44PM.png?v=1755163056"
+    },
+    {
+      "column1": 268,
+      "title": "Frosted Gleam Thin Wrist Anti Tarnish Bracelet",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 170.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPT_Image_Aug_20_2025_at_07_17_48_PM.png?v=1755697816"
+    },
+    {
+      "column1": 269,
+      "title": "Honey Glow Thin Wrist Anti Tarnish Bracelet",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 170.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPT_Image_Aug_20_2025_at_07_28_31_PM.png?v=1755698373"
+    },
+    {
+      "column1": 270,
+      "title": "Infinity Luxe Thin Wrist Anti Tarnish Bracelet",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 160.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPT_Image_Aug_20_2025_at_05_44_31_PM.png?v=1755692212"
+    },
+    {
+      "column1": 271,
+      "title": "Triluxe Thin Wrist Anti Tarnish Bracelet",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 160.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug8_2025at01_22_53PM.png?v=1755161883"
+    },
+    {
+      "column1": 272,
+      "title": "Dazea Anti Tarnish Bracelet",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 160.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPT_Image_Aug_20_2025_at_06_06_19_PM.png?v=1755693469"
+    },
+    {
+      "column1": 273,
+      "title": "Florelle Anti Tarnish Bracelet",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 170.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug8_2025at01_25_49PM.png?v=1755161500"
+    },
+    {
+      "column1": 274,
+      "title": "Infinite Aura Anti Tarnish Bracelet",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 160.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPT_Image_Aug_20_2025_at_06_11_08_PM.png?v=1755693731"
+    },
+    {
+      "column1": 275,
+      "title": "Honey Glow Anti Tarnish Bracelet",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 170.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug8_2025at04_12_03PM.png?v=1755164066"
+    },
+    {
+      "column1": 276,
+      "title": "Mystique Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 110.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug13_2025at02_00_31PM.png?v=1755156398"
+    },
+    {
+      "column1": 277,
+      "title": "Twinkle Knot Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 120.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug13_2025at02_14_27PM.png?v=1755156310"
+    },
+    {
+      "column1": 278,
+      "title": "Aqua Belle Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 90.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug13_2025at01_53_14PM.png?v=1755155345"
+    },
+    {
+      "column1": 279,
+      "title": "Infinite Luck Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 110.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/WhatsAppImage2025-08-13at15.07.42_1.jpg?v=1755155156"
+    },
+    {
+      "column1": 280,
+      "title": "Pearlaire Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 140.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageAug13_2025at02_18_07PM.png?v=1755153925"
+    },
+    {
+      "column1": 281,
+      "title": "Zyra Chain Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 65.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageJul24_2025at02_23_29PM.png?v=1753784344"
+    },
+    {
+      "column1": 282,
+      "title": "Regalia Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 115.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageJul24_2025at03_47_54PM.png?v=1753784293"
+    },
+    {
+      "column1": 283,
+      "title": "Orion Shine Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 160.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageJul24_2025at03_02_05PM.png?v=1753784252"
+    },
+    {
+      "column1": 284,
+      "title": "Oriana Charm Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 120.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/WhatsAppImage2025-07-27at2.31.45PM.jpg?v=1754068572"
+    },
+    {
+      "column1": 285,
+      "title": "Luna Love Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 125.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageJul24_2025at04_04_12PM.png?v=1753784165"
+    },
+    {
+      "column1": 286,
+      "title": "Infinique Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 120.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageJul24_2025at03_28_49PM.png?v=1753803025"
+    },
+    {
+      "column1": 287,
+      "title": "Heart of Grace Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 115.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPT_Image_Aug_1_2025_at_10_51_43_PM.png?v=1754068944"
+    },
+    {
+      "column1": 288,
+      "title": "Heart of Fleur Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 115.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageJul27_2025_02_05_35PM.png?v=1753803047"
+    },
+    {
+      "column1": 289,
+      "title": "Blush Belle Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 115.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageJul24_2025at04_07_38PM.png?v=1753783964"
+    },
+    {
+      "column1": 290,
+      "title": "Aurum Luck Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 170.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageJul24_2025at03_11_00PM.png?v=1753783907"
+    },
+    {
+      "column1": 291,
+      "title": "Amoura Bloom Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 170.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageJul24_2025at03_37_33PM.png?v=1753783863"
+    },
+    {
+      "column1": 292,
+      "title": "The Statement Edit Anti Tarnish Earrings",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 125.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/WhatsAppImage2025-07-27at22.57.53_5.jpg?v=1753783662"
+    },
+    {
+      "column1": 293,
+      "title": "M Statement Anti Tarnish Earrings",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 140.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/WhatsAppImage2025-07-27at22.57.53_13.jpg?v=1753789163"
+    },
+    {
+      "column1": 294,
+      "title": "La Rose Anti Tarnish Earrings",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 160.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/WhatsAppImage2025-07-27at22.57.51.jpg?v=1753789198"
+    },
+    {
+      "column1": 295,
+      "title": "Heart Hustle Anti Tarnish Earrings",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 130.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/WhatsAppImage2025-07-27at22.57.52_5.jpg?v=1753783436"
+    },
+    {
+      "column1": 296,
+      "title": "Golden Mirage Anti Tarnish Earrings",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 100.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/WhatsApp_Image_2025-07-27_at_22.57.52_4.jpg?v=1753789224"
+    },
+    {
+      "column1": 297,
+      "title": "Day & Night Anti Tarnish Earrings",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 85.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/WhatsAppImage2025-07-27at22.57.53_2.jpg?v=1753789243"
+    },
+    {
+      "column1": 298,
+      "title": "Black Bar Anti Tarnish Earrings",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 130.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/WhatsAppImage2025-07-27at22.57.53_11.jpg?v=1753789314"
+    },
+    {
+      "column1": 299,
+      "title": "White Clover Anti Tarnish Bracelet",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 100.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/WhatsAppImage2025-07-27at2.31.46PM_1.jpg?v=1753783085"
+    },
+    {
+      "column1": 300,
+      "title": "Sway Anti Tarnish Bracelet",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 175.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/WhatsAppImage2025-07-27at23.22.01_3.jpg?v=1753783030"
+    },
+    {
+      "column1": 301,
+      "title": "Heart & Harmony Anti Tarnish Bracelet",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 165.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageJul24_2025at04_41_41PM.png?v=1753788290"
+    },
+    {
+      "column1": 302,
+      "title": "Ember Gold Anti Tarnish Bracelet",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 100.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/WhatsAppImage2025-07-28at12.26.32_1.jpg?v=1753782898"
+    },
+    {
+      "column1": 303,
+      "title": "\u00c9lan Drap\u00e9 Anti Tarnish Braclete",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 126.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageJul27_2025_02_18_25PM.png?v=1755167181"
+    },
+    {
+      "column1": 304,
+      "title": "Eclipse Cuff Anti Tarnish Braclete",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 210.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/WhatsAppImage2025-07-27at23.22.00_1.jpg?v=1753782754"
+    },
+    {
+      "column1": 305,
+      "title": "Calibre Anti Tarnish Braclete",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 240.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/WhatsAppImage2025-07-27at23.22.00_2.jpg?v=1753782694"
+    },
+    {
+      "column1": 306,
+      "title": "Black & White Clover Anti Tarnish Braclete",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 100.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/WhatsApp_Image_2025-07-29_at_12.35.02_PM.jpg?v=1753788939"
+    },
+    {
+      "column1": 307,
+      "title": "Amora Anti Tarnish Braclete",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 180.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/WhatsAppImage2025-07-28at12.26.33_1.jpg?v=1753782528"
+    },
+    {
+      "column1": 308,
+      "title": "Ribbon Cuff Anti Tarnish Braclete",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 150.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/0107BA1D-4346-4BE3-8889-49B89B973A4D.png?v=1752867514"
+    },
+    {
+      "column1": 309,
+      "title": "Golden Flow Anti Tarnish Braclete",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 180.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/5BFE0C96-FA1A-4CB9-A466-563F8AD94ACA.png?v=1752867323"
+    },
+    {
+      "column1": 310,
+      "title": "Black & Shine Anti Tarnish Braclete",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 135.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/162395E1-482B-4DB5-977A-5E48797954BF.png?v=1752867121"
+    },
+    {
+      "column1": 311,
+      "title": "Dainty Bloom Anti Tarnish Braclete",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 150.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/6e22ba8e-50f4-4fa8-8b80-a4c7b57ba48a.jpg?v=1752861248"
+    },
+    {
+      "column1": 312,
+      "title": "Twin Butterfly Cuff Anti Tarnish Braclete",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 140.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/02a4d241-94f3-4555-9b0f-d33c065854f0.jpg?v=1752861004"
+    },
+    {
+      "column1": 313,
+      "title": "Golden Orbit Anti Tarnish Braclete",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 200.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/2ead6b59-2813-4d64-a1c2-7c98ca7ad79d.jpg?v=1752860300"
+    },
+    {
+      "column1": 314,
+      "title": "Love Links Anti Tarnish Braclete",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 135.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/9AAD5193-1A37-4654-805C-38CCCC9374C0.png?v=1752859722"
+    },
+    {
+      "column1": 315,
+      "title": "Mystic Eye Anti Tarnish Braclete",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 195.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/CA3A4C57-481D-4F96-991D-2646B675204C.png?v=1752859663"
+    },
+    {
+      "column1": 316,
+      "title": "Triangle Dangles",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 45.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ae5b849c-685c-43bd-b41f-20795f19f5d8.jpg?v=1752860657"
+    },
+    {
+      "column1": 317,
+      "title": "Butterfly Strings Anti Tarnish Earrings",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 145.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/A64BF93F-35BC-4AD7-9253-464A0595AEC5.png?v=1752860711"
+    },
+    {
+      "column1": 318,
+      "title": "Gilded Petals Anti Tarnish Earrings",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 75.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/C3163E39-CAD7-42CA-98B6-50D9F4327859.png?v=1752858845"
+    },
+    {
+      "column1": 319,
+      "title": "Ribbon Drops Anti Tarnish Earrings",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 160.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/EF2C9EA4-9881-4CDC-90DD-0EC1FE4464FF.png?v=1752860727"
+    },
+    {
+      "column1": 320,
+      "title": "Petite Hearts Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 150.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageJul17_2025at02_04_56PM.png?v=1752859944"
+    },
+    {
+      "column1": 321,
+      "title": "Noir Bijoux Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 170.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/FB6561D9-31F1-44DF-B7CC-E8A354D75552.png?v=1752860605"
+    },
+    {
+      "column1": 322,
+      "title": "Iris Bloom Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 120.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/D5CAB86F-8F8B-4260-82CF-51D00BF81C97.png?v=1753812869"
+    },
+    {
+      "column1": 323,
+      "title": "Golden Drops Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 105.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/2742FB40-1E4E-432A-BBD5-4D087465EFE4.png?v=1753000017"
+    },
+    {
+      "column1": 324,
+      "title": "Elysian Layers Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 190.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageJul17_2025at01_16_11PM.png?v=1752849569"
+    },
+    {
+      "column1": 325,
+      "title": "Jade Fleur",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 37.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/FC9B683F-B922-4A46-97BD-ECDE0CDF7F9E.png?v=1752860785"
+    },
+    {
+      "column1": 326,
+      "title": "Serene Shield Rose Anti Tarnish Braclete",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 150.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/RoseGold3.jpg?v=1752057777"
+    },
+    {
+      "column1": 327,
+      "title": "Vienne Anti Tarnish Braclete",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 180.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/A6FA8A7A-677E-4B0F-8F26-41C331B7E72C.png?v=1751881480"
+    },
+    {
+      "column1": 328,
+      "title": "Ivory Clover Anti Tarnish Braclete",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 170.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/Screenshot_2025-07-16_184006.jpg?v=1752687654"
+    },
+    {
+      "column1": 329,
+      "title": "Helix Anti Tarnish Braclete",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 240.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageJul5_2025_01_11_05AM.png?v=1751881206"
+    },
+    {
+      "column1": 330,
+      "title": "Celeste",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 170.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/WhatsAppImage2025-07-04at7.07.17PM.jpg?v=1751880977"
+    },
+    {
+      "column1": 331,
+      "title": "Serene Shield Gold Anti Tarnish Braclete",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 160.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/F0DB6329-1800-4D39-9C32-0A2FDE0ABF0D.png?v=1751883264"
+    },
+    {
+      "column1": 332,
+      "title": "Halo Charm Anti Tarnish Braclete",
+      "Product Category": "Apparel & Accessories > Jewelry > Bracelets",
+      "Cost per item": 210.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageJul5_2025_10_53_27AM.png?v=1751880733"
+    },
+    {
+      "column1": 333,
+      "title": "Shell\u00e9 Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 150.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/1F5E3A81-E695-40B2-B1E6-B7D0A630D118.png?v=1751880657"
+    },
+    {
+      "column1": 334,
+      "title": "Prism Dance Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 170.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/C722C479-5CD1-4021-A5EA-3E18B4A4BF28.png?v=1752860043"
+    },
+    {
+      "column1": 335,
+      "title": "Emerald Charm Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Charms & Pendant",
+      "Cost per item": 130.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/WhatsApp_Image_2025-07-18_at_6.38.47_PM.jpg?v=1752860570"
+    },
+    {
+      "column1": 336,
+      "title": "Lunara Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 250.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/IMG_0478.jpg?v=1757572333"
+    },
+    {
+      "column1": 337,
+      "title": "Marbella Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 170.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/cfabe5ae-b7d5-47a2-af38-df3d86b5406f.jpg?v=1751880102"
+    },
+    {
+      "column1": 338,
+      "title": "Ribbon Aura Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 120.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/41107ec4-b2a0-4802-b21a-d7f96999c686.jpg?v=1752860018"
+    },
+    {
+      "column1": 339,
+      "title": "Twilight Heart Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 140.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/659da4e5-ff88-4276-8d16-009fad3970b9_1.jpg?v=1752861587"
+    },
+    {
+      "column1": 340,
+      "title": "Butterfly Kiss Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 170.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/WhatsApp_Image_2025-07-18_at_6.39.23_PM.jpg?v=1752860441"
+    },
+    {
+      "column1": 341,
+      "title": "Starlit Charms Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 190.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/81fda6ee-8241-47fd-aa52-9f32b36085f0.jpg?v=1751879451"
+    },
+    {
+      "column1": 342,
+      "title": "Luna Heart Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 115.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/51d26238-d114-43cd-a81f-013b15dd3d0d.jpg?v=1751879159"
+    },
+    {
+      "column1": 343,
+      "title": "Ocean Charm Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 160.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/9d31b86a-acaf-4b55-8872-dbf1a002111f.jpg?v=1751879053"
+    },
+    {
+      "column1": 344,
+      "title": "Honey Heart Anti Tarnish Necklace",
+      "Product Category": "Apparel & Accessories > Jewelry > Necklaces",
+      "Cost per item": 140.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/dd4bf6f7-223b-4fac-8b73-3aa793504099.jpg?v=1752859996"
+    },
+    {
+      "column1": 345,
+      "title": "Midnight Muse Anti Tarnish Earrings",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 100.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/WhatsAppImage2025-07-05at12.08.16AM.jpg?v=1751878753"
+    },
+    {
+      "column1": 346,
+      "title": "Ocean Kiss",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 45.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/CB4A5124-FF15-46C4-96FA-A7E2A141F072.png?v=1752860735"
+    },
+    {
+      "column1": 347,
+      "title": "Diamond Aura",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 45.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/B713EB02-8FD9-4465-B945-F9650D3CFDE6.png?v=1752860742"
+    },
+    {
+      "column1": 348,
+      "title": "Lotus Whisper",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 65.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageJul6_2025_03_24_28PM.png?v=1751878297"
+    },
+    {
+      "column1": 349,
+      "title": "Petal Pearl Hoops Anti Tarnish Earrings",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 100.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/ChatGPTImageJul6_2025_02_09_44PM.png?v=1751878161"
+    },
+    {
+      "column1": 350,
+      "title": "Blossom Gleam Anti Tarnish Earrings",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 145.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/EC384ADA-E368-48A2-877A-DAD3196F6FB5.png?v=1751878047"
+    },
+    {
+      "column1": 351,
+      "title": "Noir Edge Anti Tarnish Earrings",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 120.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/88BD99CA-5DD1-457A-8189-AEEA43014256.png?v=1751877876"
+    },
+    {
+      "column1": 352,
+      "title": "Golden Muse Anti Tarnish Earrings",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 165.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/08A11A47-9CA2-4858-867C-A9F2F758274E.png?v=1752860752"
+    },
+    {
+      "column1": 353,
+      "title": "Forest Fleur",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 37.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/EBEB8A81-CD16-4036-9F93-9D9F23B84499.png?v=1751882418"
+    },
+    {
+      "column1": 354,
+      "title": "Snowdrop",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 37.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/07713817-3054-4CE4-91EB-BFDEC53401B0.png?v=1752999973"
+    },
+    {
+      "column1": 355,
+      "title": "Pink Moondrop",
+      "Product Category": "Apparel & Accessories > Jewelry > Earrings",
+      "Cost per item": 37.0,
+      "Image Src": "https://cdn.shopify.com/s/files/1/0942/2792/3223/files/F3107052-2B88-4B1D-B600-CEEFB821F130.png?v=1752999994"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "title": "Honey Glow Thin Wrist Anti Tarnish Bracelet",
+      "product_category": "Apparel & Accessories > Jewelry > Bracelets",
+      "cost_per_item": 170.0,
+      "created_at": "2025-10-21 12:26:15",
+      "updated_at": "2025-10-21 12:26:15",
+      "image_url": null
+    },
+    {
+      "id": 2,
+      "title": "Frosted Gleam Thin Wrist Anti Tarnish Bracelet",
+      "product_category": "Apparel & Accessories > Jewelry > Bracelets",
+      "cost_per_item": 170.0,
+      "created_at": "2025-10-21 12:26:15",
+      "updated_at": "2025-10-21 12:26:15",
+      "image_url": null
+    },
+    {
+      "id": 3,
+      "title": "White Amour Anti Tarnish Earrings",
+      "product_category": "Apparel & Accessories > Jewelry > Earrings",
+      "cost_per_item": 130.0,
+      "created_at": "2025-10-21 12:26:15",
+      "updated_at": "2025-10-21 12:26:15",
+      "image_url": null
+    },
+    {
+      "id": 4,
+      "title": "Star of the Sea Anti Tarnish Earrings",
+      "product_category": "Apparel & Accessories > Jewelry > Earrings",
+      "cost_per_item": 110.0,
+      "created_at": "2025-10-21 12:26:15",
+      "updated_at": "2025-10-21 12:26:15",
+      "image_url": null
+    },
+    {
+      "id": 5,
+      "title": "string",
+      "product_category": "string",
+      "cost_per_item": 1.0,
+      "created_at": "2025-10-21 18:14:29",
+      "updated_at": "2025-10-21 18:14:29",
+      "image_url": null
+    },
+    {
+      "id": 6,
+      "title": "string",
+      "product_category": "string",
+      "cost_per_item": 1.0,
+      "created_at": "2025-10-21 18:14:32",
+      "updated_at": "2025-10-21 18:14:32",
+      "image_url": null
+    },
+    {
+      "id": 7,
+      "title": "string",
+      "product_category": "string",
+      "cost_per_item": 1.0,
+      "created_at": "2025-10-21 19:55:48",
+      "updated_at": "2025-10-21 19:58:26",
+      "image_url": null
+    },
+    {
+      "id": 8,
+      "title": "Test Product",
+      "product_category": "Test Category",
+      "cost_per_item": 100.0,
+      "created_at": "2025-10-21 21:10:33",
+      "updated_at": "2025-10-21 21:10:51",
+      "image_url": null
+    },
+    {
+      "id": 9,
+      "title": "Test Product",
+      "product_category": "Test Category",
+      "cost_per_item": 100.0,
+      "created_at": "2025-10-21 21:18:14",
+      "updated_at": "2025-10-21 21:18:21",
+      "image_url": null
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "User",
+      "email": "admin@example.com",
+      "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$BMDYm3OOMcb4PyckhNCakw$xR97tNwHDy9xSbQ5rW/gp9+LaEW4q7sBxvgTgjZ+hXE",
+      "is_admin": 1
+    },
+    {
+      "id": 2,
+      "name": "User",
+      "email": "user@example.com",
+      "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$MybEeO+9t/Ze6z3H+F9LiQ$iJ6mbNACNf9XSkOM+DOG1Kg2YXPbgtsJdVmzdbu0GSA",
+      "is_admin": 0
+    },
+    {
+      "id": 3,
+      "name": "aditya",
+      "email": "adit@gmail.com",
+      "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$1VprTYmRshZi7F2r1XoP4Q$K38YpjGZMeieTr1tE9pYRcFKvNzDRfMQixBccOQvlb0",
+      "is_admin": 0
+    },
+    {
+      "id": 4,
+      "name": "Harsh",
+      "email": "hg568861@gmail.com",
+      "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$aW1tLeU8x7gXIkSIMQZgDA$GjbHyYUGxRZVYBp40Bhid1CCEECYSUug3uCJbVPR8D8",
+      "is_admin": 0
+    },
+    {
+      "id": 5,
+      "name": "Jatin",
+      "email": "jatin@gmail.com",
+      "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$i3HuXYvROgcgxLg3pjQGYA$GURmSOn8W67Fb1C32zjKosllfCfbLXGqHvpXxBjo/Xk",
+      "is_admin": 0
+    }
+  ]
+}
